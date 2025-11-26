@@ -1,8 +1,8 @@
 CC = gcc
 CFLAGS = -Wall -Wextra -g
 DEFS := \
-    -D KH_AGENT_UUID='"$(KH_AGENT_UUID)"' \
- 	-D KH_HARDWARE_BREAKPOINT_BYPASS_DOTNET=${KH_HARDWARE_BREAKPOINT_BYPASS_DOTNET} \
+    -D ARG1='"$(ARG1)"' \
+ 	-D ARG2=${ARG2} \
 
 # Source directory
 SRCDIR = src
